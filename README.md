@@ -12,7 +12,7 @@ sadar: compact json utility for sort trace (typescript)
 ## Usage
 
 ```sh
-npx sadar input.json
+node --experimental-strip-types src/index.ts input.json
 ```
 
 Or from code:
